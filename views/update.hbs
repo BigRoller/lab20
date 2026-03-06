@@ -1,0 +1,16 @@
+<form action="/Update/{{id}}" method="POST">
+
+<input id="editInput" name="name" value="{{item.name}}">
+<input name="phone" value="{{item.phone}}">
+
+<button type="submit">Изменить</button>
+
+</form>
+
+<form action="/Delete/{{id}}" method="POST">
+<button id="deleteBtn" type="submit">Удалить</button>
+</form>
+
+{{{cancelButton}}}
+
+<script src="/script.js"></script>  

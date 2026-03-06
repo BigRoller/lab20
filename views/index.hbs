@@ -1,0 +1,7 @@
+<a href="/Add">Добавить</a>
+
+<ul>
+{{#each data}}
+    {{> row name=this.name phone=this.phone index=@index}}
+{{/each}}
+</ul>
