@@ -86,6 +86,12 @@ app.post("/Delete/:id", (req, res) => {
     res.redirect("/");
 });
 
+app.get('/debug-json', (req, res) => {
+    const data = fs.readFileSync(FILE, 'utf8');
+    res.header("Content-Type", "application/json");
+    res.send(data);
+});
+
 const port = process.env.PORT || 3000;
 
 app.listen(port, () => {
